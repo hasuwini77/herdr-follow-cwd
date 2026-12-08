@@ -1,6 +1,6 @@
 id = "hasuwini77.follow-cwd"
 name = "Follow CWD"
-version = "0.1.0"
+version = "0.1.1"
 min_herdr_version = "0.7.5"
 description = "Keep workspace labels in sync with the directory their panes actually live in"
 platforms = ["linux", "macos"]

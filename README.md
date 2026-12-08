@@ -98,6 +98,15 @@ sh run.sh --dry-run   # print what would be renamed, change nothing
 State (label ownership, rate-limit stamp) lives in the plugin state dir, never
 in the repo.
 
+## More Herdr tools
+
+- [worktree-fleet](https://github.com/hasuwini77/worktree-fleet) — parallel agent builds in git worktrees, with a live fleet board
+- [herdr-tab-git](https://github.com/hasuwini77/herdr-tab-git) — git branch and status per tab in the Spaces sidebar
+- [herdr-spinner](https://github.com/hasuwini77/herdr-spinner) — animated spinner for panes in the working state
+- [herdr-quest](https://github.com/hasuwini77/herdr-quest) — your agents as an RPG party in the terminal
+- [herdr-lagom](https://github.com/hasuwini77/herdr-lagom) — layout and six WCAG-checked themes
+- [herdr-inside](https://github.com/hasuwini77/herdr-inside) — how Herdr works, read from its source
+
 ## License
 
 MIT
